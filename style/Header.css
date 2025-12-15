@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+header{
+    width: 100%;
+    height: 28vh;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #122133;
+}
+header > .nav-top{
+    width: 100%;
+    height: 68%;
+    padding: 0px 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1B3351;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.5);
+}
+header > .nav-top > img{
+    width: 250px;
+}
+header > .nav-top > .menu-top,
+header > .nav-bottom > .menu-bottom {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+}
+header > .nav-top > .menu-top > li,
+header > .nav-bottom > .menu-bottom > li{
+    padding:15px;
+    position: relative;
+}
+header > .nav-top > .menu-top > li:hover{
+    background-color: blue;
+    border-radius: 8px;
+}
+header > .nav-top > .menu-top > li > a,
+header > .nav-bottom > .menu-bottom > li > a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > a,
+header > .nav-top > .menu-top > li:nth-child(4) > i{
+    color: #cea939;
+}
+header > .nav-top > .menu-top > li:nth-child(5){
+    padding: 12px;
+    border-radius: 0px;
+    cursor: pointer;
+}
+header > .nav-top > .menu-top > li:nth-child(5) > img{
+    width: 35px;
+    border: 1px solid white;
+    border-radius: 2px; 
+}
+/* style icon */
+header > .nav-top > .menu-top > li > i,
+header > .nav-bottom > .menu-bottom > li > i{
+    color:white
+}
+/* rotate */
+header > .nav-top > .menu-top > li:hover > .fa-angle-down,
+header > .nav-bottom > .menu-bottom > li:hover > .fa-angle-down{
+    transform: rotate(180deg);
+}
+/* dropdown */
+header > .nav-top > .menu-top > li,
+header > .nav-bottom > .menu-bottom > li{
+    position: relative;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown,
+/* navbar-bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown{
+    width: 250px;
+    background-color: #091521;
+    position: absolute;
+    height: 0px ;
+    overflow: hidden;
+    list-style-type: none;
+    right: 0;
+    top: 100%;
+    border-radius: 10px;     
+    transition: all .2s ease-in-out;
+}
+/* hover dropdown */
+header > .nav-top > .menu-top > li:hover:nth-child(4) > .dropdown,
+header > .nav-top > .menu-top > li:hover:nth-child(2) > .dropdown,
+/* navbar bottom */
+header > .nav-bottom > .menu-bottom > li:hover > .dropdown{
+    border: 1px solid gray;
+    height: 80px;
+    padding: 5px;
+    transition: all .2s ease-in-out;
+}
+/* height dropdown 2 */
+header > .nav-top > .menu-top > li:hover:nth-child(2) > .dropdown,
+/* nav bottom */
+header > .nav-top > .menu-top > li:hover > .dropdown {
+    height: 160px;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown > li,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown > li,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown > li
+{
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown > li {
+    align-items: start;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown > li > a,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown > li > a,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown > li > a{
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+header > .nav-top > .menu-top > li:nth-child(4) > .dropdown > li:hover> a,
+header > .nav-top > .menu-top > li:nth-child(2) > .dropdown > li:hover > a,
+/* nav bottom */
+header > .nav-bottom > .menu-bottom > li > .dropdown > li:hover > a
+{
+    color: #cea939;
+    text-decoration: underline;
+}
+/* navbar bottom */
+header{
+    width: 100%;
+    height: 28vh;
+    background-color: #122133;
+}
+header > .nav-bottom {
+    width: 100%;
+    height: 32%;
+    padding: 0px 10rem;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid white;
+}

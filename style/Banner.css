@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    width: 100%;
+    background-color: #1b2232;
+    box-shadow: 0px 0px 10px black;
+}
+main > .banner > .banner-image{
+    width: 100%;
+    height: 420px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    animation: scrollBanner 5s linear infinite;
+}
+@keyframes scrollBanner {
+    0%{
+        background-image: url("../Assets/icons/image/banner-1.jpg");
+    }
+    50%{
+        background-image: url("../Assets/icons/image/banner-2.jpg");
+    }
+    100%{
+        background-image: url("../Assets/icons/image/banner-3.jpg");
+    }
+}
